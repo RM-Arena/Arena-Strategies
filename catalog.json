@@ -1,8 +1,8 @@
 {
   "format": "arena-strategy-library-v1",
   "min_client_version": "0.8.1",
-  "archive": "bundles/7be46e73e8b78afc0d1a6fad0380201028d7911015baa37fc3fd42a472780837.zip",
-  "sha256": "7be46e73e8b78afc0d1a6fad0380201028d7911015baa37fc3fd42a472780837",
-  "bytes": 109065,
-  "count": 4
+  "archive": "bundles/8c339736bb3142f12c5366bbd12bc6210a842702f533ada8fa7ce03c4109cbb4.zip",
+  "sha256": "8c339736bb3142f12c5366bbd12bc6210a842702f533ada8fa7ce03c4109cbb4",
+  "bytes": 121293,
+  "count": 5
 }
