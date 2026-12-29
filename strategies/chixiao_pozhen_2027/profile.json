@@ -1,0 +1,10 @@
+{
+  "format": "rmuc-strategy-profile-v1",
+  "agent": {
+    "provider": "tencent-hy",
+    "model": "Tencent Hunyuan Hy"
+  },
+  "tactic": "balanced",
+  "tags": [],
+  "created_at": 1798544601.6529868
+}
