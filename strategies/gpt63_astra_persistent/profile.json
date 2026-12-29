@@ -1,0 +1,19 @@
+{
+  "format": "rmuc-strategy-profile-v1",
+  "agent": {
+    "provider": "openai",
+    "model": "Codex"
+  },
+  "tactic": "siege",
+  "tags": [
+    "assembly",
+    "aerial",
+    "sniping",
+    "focus_fire",
+    "outpost_rush",
+    "base_rush"
+  ],
+  "display_name": "GPT63 · Astra Persistent",
+  "author": "Astra Persistent",
+  "description": "哨兵和三架无人机协同破前哨，再分攻基地正面和侧面。步兵根据基地血量变化、可见弹道和炮口朝向锁定威胁，敌军减员后立即增援。重型运料装配，解锁后炮击。"
+}
