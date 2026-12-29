@@ -1,0 +1,11 @@
+{
+  "format": "rmuc-strategy-profile-v1",
+  "agent": {
+    "provider": "deepseek",
+    "model": "deepseek-flash"
+  },
+  "tactic": "balanced",
+  "tags": [],
+  "display_name": "赤霄破阵",
+  "created_at": 1798544143.9850082
+}
